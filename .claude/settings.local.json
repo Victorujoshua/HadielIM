@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node -e \"const { toZonedTime, format } = require\\('date-fns-tz'\\); const d = toZonedTime\\(new Date\\(\\), 'Africa/Lagos'\\); console.log\\(format\\(d, 'HH:mm:ss', { timeZone: 'Africa/Lagos' }\\)\\)\")",
+      "Bash(npx tsc *)",
+      "Bash(Get-ChildItem -Path \"C:\\\\Users\\\\HomePC\\\\Documents\\\\Projects\\\\hadiel-im-ops\\\\src\" -Directory)",
+      "Bash(Select-Object Name)",
+      "PowerShell(Get-ChildItem -Path \"C:\\\\Users\\\\HomePC\\\\Documents\\\\Projects\\\\hadiel-im-ops\\\\src\" -Directory | ForEach-Object { $_.Name })"
+    ]
+  }
+}
